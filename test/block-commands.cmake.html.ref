@@ -1,0 +1,53 @@
+<body>
+<pre id='vimCodeElement'>
+<span class="Statement">if</span>(<span class="ModeMsg">ENABLED</span>)
+    <span class="Comment"># set(comment ON) must remain a comment.</span>
+    <span class="Identifier">set</span>(value <span class="ModeMsg">ON</span>)
+    <span class="Identifier">add_library</span>(example <span class="ModeMsg">STATIC</span> example.c)
+    <span class="WarningMsg">exec_program</span>(tool)
+    <span class="Identifier">configure_package_config_file</span>(input output <span class="ModeMsg">INSTALL_DESTINATION</span> lib)
+    <span class="Comment">#[=[</span>
+<span class="Comment">    endif()</span>
+<span class="Comment">    set(comment OFF)</span>
+<span class="Comment">    ]=]</span>
+<span class="Statement">    foreach</span>(item <span class="ModeMsg">IN</span> <span class="ModeMsg">ITEMS</span> a b)
+        <span class="Identifier">set</span>(nested <span class="ModeMsg">ON</span>)
+        <span class="Identifier">add_library</span>(nested <span class="ModeMsg">STATIC</span> nested.c)
+<span class="Statement">    endforeach</span>()
+<span class="Statement">elseif</span>(OTHER)
+    <span class="Identifier">set</span>(value <span class="ModeMsg">OFF</span>)
+<span class="Statement">else</span>()
+    <span class="Identifier">set</span>(value DEFAULT)
+<span class="Statement">endif</span>()
+
+<span class="Statement">foreach</span>(item <span class="ModeMsg">IN</span> <span class="ModeMsg">ITEMS</span> a b)
+    <span class="Identifier">set</span>(value <span class="ModeMsg">ON</span>)
+    <span class="Identifier">add_library</span>(example <span class="ModeMsg">STATIC</span> example.c)
+<span class="Statement">endforeach</span>()
+
+<span class="Statement">while</span>(<span class="ModeMsg">ENABLED</span>)
+    <span class="Identifier">set</span>(value <span class="ModeMsg">OFF</span>)
+    <span class="Identifier">add_library</span>(example <span class="ModeMsg">STATIC</span> example.c)
+<span class="Statement">endwhile</span>()
+
+<span class="Statement">function</span>(example)
+    <span class="Identifier">set</span>(value <span class="ModeMsg">ON</span>)
+    <span class="Identifier">add_library</span>(example <span class="ModeMsg">STATIC</span> example.c)
+<span class="Statement">    if</span>(<span class="ModeMsg">ENABLED</span>)
+        <span class="Identifier">set</span>(nested <span class="ModeMsg">ON</span>)
+<span class="Statement">    endif</span>()
+<span class="Statement">endfunction</span>()
+
+<span class="Statement">block</span>()
+    <span class="Identifier">set</span>(value <span class="ModeMsg">ON</span>)
+    <span class="Identifier">add_library</span>(example <span class="ModeMsg">STATIC</span> example.c)
+<span class="Statement">endblock</span>()
+
+<span class="Statement">macro</span>(example)
+    <span class="Identifier">set</span>(value <span class="ModeMsg">ON</span>)
+    <span class="Identifier">add_library</span>(example <span class="ModeMsg">STATIC</span> example.c)
+<span class="Statement">endmacro</span>()
+
+<span class="Identifier">set</span>(outside <span class="ModeMsg">ON</span>)
+</pre>
+</body>

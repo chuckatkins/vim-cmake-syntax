@@ -1,3 +1,5 @@
+" Keep folded line widths independent of the terminal.
+set columns=159
 call system('rm ' .. output)
 set foldmethod=syntax
 %foldo!
